@@ -3,7 +3,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* MENU */
 header {
     background: #2ecc71;
     padding: 15px;
@@ -23,7 +22,6 @@ nav {
     text-decoration: none;
 }
 
-/* HERO CENTRALIZADO */
 .hero {
     min-height: 100vh;
     background: 
@@ -37,7 +35,7 @@ nav {
     padding: 20px;
 }
 
-/* TEXTO HERO */
+
 .hero-text {
     max-width: 700px;
 }
@@ -62,7 +60,7 @@ nav {
 
 }
 
-/* BOTÃO */
+
 .btn {
     background: #2ecc71;
     color: black;
@@ -77,13 +75,13 @@ nav {
     background: #27ae60;
 }
 
-/* SEÇÕES */
+
 .section {
     padding: 80px 20px;
     text-align: center;
     background: #f8f9fa;
 }
-/* CARDS */
+
 .cards {
     display: flex;
     justify-content: center;
@@ -98,7 +96,6 @@ nav {
     border-radius: 10px;
 }
 
-/* GALERIA PROFISSIONAL */
 .galeria {
     display: flex;
     justify-content: center;
@@ -135,14 +132,13 @@ nav {
     border-radius: 10px;
 }
 
-/* CONTATO */
+
 .contato {
     background: #2ecc71;
     color: white;
     padding: 50px 20px;
 }
 
-/* RODAPÉ */
 footer {
     background: #222;
     color: white;
@@ -150,7 +146,7 @@ footer {
     padding: 10px;
 }
 
-/* WHATSAPP */
+
 .whatsapp-float {
     position: fixed;
     bottom: 20px;
@@ -173,7 +169,6 @@ footer {
     animation: pulse 1.5s infinite;
 }
 
-/* ANIMAÇÃO */
 @keyframes pulse {
     0% {
         transform: scale(1);
@@ -188,7 +183,7 @@ footer {
     }
 }
 
-/* RESPONSIVO (CELULAR) */
+
 @media (max-width: 768px) {
     .hero-text h1 {
         font-size: 32px;
@@ -211,7 +206,7 @@ footer {
     margin-top: 15px;
 }
 
-/* CONTAINER DOS CONTATOS */
+
 .info-contato {
     display: flex;
     justify-content: space-between;
@@ -226,7 +221,7 @@ footer {
     font-weight: bold;
 }
 
-/* RESPONSIVO (celular) */
+
 @media (max-width: 600px) {
     .info-contato {
         flex-direction: column;
@@ -234,7 +229,6 @@ footer {
         text-align: center;
     }
 }
-/* TÍTULO CONTATO CENTRALIZADO */
 .contato h2 {
     text-align: center;
     margin-bottom: 30px;
